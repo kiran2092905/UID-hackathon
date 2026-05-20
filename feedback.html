@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSM 2026 | Event Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo"> SCB 2026</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sports.html">Events & Registration</a></li>
+            <li><a href="feedback.html" class="active">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main class="container" style="max-width: 700px;">
+        <section class="card">
+            <h2>Post-Event Feedback Review</h2>
+            <p style="font-size:0.9rem; color:#718096; margin-bottom:1.5rem;">Help us tune overall operational performance. Registration key checks are validated prior to logging pipeline feedback entries.</p>
+           
+            <form id="feedbackForm" novalidate>
+                <div class="form-group">
+                    <label for="fbRegNum">Your Registration Number *</label>
+                    <input type="text" id="fbRegNum" class="form-control" placeholder="REG2023X4041">
+                </div>
+
+                <div class="form-group">
+                    <label for="fbEvent">Attended Event Match *</label>
+                    <select id="fbEvent" class="form-control">
+                        <option value="">-- Choose Target Match --</option>
+                        <option value="ATH-101">ATH-101: 100m Sprint Gold</option>
+                        <option value="FB-202">FB-202: Inter-Dept Football Cup</option>
+                        <option value="BB-303">BB-303: 3v3 Basketball Showdown</option>
+                        <option value="TT-404">TT-404: Table Tennis Singles</option>
+                        <option value="CR-505">CR-505: T10 Cricket Bash Championship</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Operational Event Rating *</label>
+                    <div style="display: flex; gap: 1.5rem; margin-top: 0.5rem; background: #edf2f7; padding: 0.75rem; border-radius: 4px;">
+                        <label style="font-weight:normal; cursor:pointer;"><input type="radio" name="rating" value="5" checked> Excellent</label>
+                        <label style="font-weight:normal; cursor:pointer;"><input type="radio" name="rating" value="4"> Good</label>
+                        <label style="font-weight:normal; cursor:pointer;"><input type="radio" name="rating" value="3"> Satisfactory</label>
+                        <label style="font-weight:normal; cursor:pointer;"><input type="radio" name="rating" value="2"> Fair</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="fbComments">Observation Insights / Constructive Remarks *</label>
+                    <textarea id="fbComments" class="form-control" rows="5" placeholder="Share your experience (infrastructure layout, officiating quality, timing schedules)..."></textarea>
+                </div>
+
+                <button type="submit" class="btn">Broadcast Feedback Entry</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Campus Sports Committee. All Rights Reserved.</p>
+        <p>Inquiries: <span>sportsmeet2026@college.edu</span> | Hotlines: <span>+91 98765 43210</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
